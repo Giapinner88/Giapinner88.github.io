@@ -7,7 +7,7 @@
    Only add links to work you are allowed to make public.
 
    Project cards:   phantom, tool, swingup, prb, flix
-   Publications:    icra, journal, ifomm, hust, icema
+   Publications:    review, journal, ifomm, hust, icema
 ------------------------------------------------------------------- */
 window.LINKS = {
   phantom: { paper: "", video: "", code: "" },
@@ -16,7 +16,7 @@ window.LINKS = {
   prb:     { paper: "", video: "", code: "" },
   flix:    { paper: "", video: "", code: "" },
 
-  icra:    { paper: "", video: "", code: "" },
+  review:  { paper: "", video: "", code: "" },
   journal: { paper: "", video: "", code: "" },
   ifomm:   { paper: "https://link.springer.com/chapter/10.1007/978-3-032-29469-2_23", video: "", code: "" },
   hust:    { paper: "papers/hust2026-swing-up-nmpc-prb.pdf", video: "", code: "" },
